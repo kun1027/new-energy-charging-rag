@@ -1,6 +1,6 @@
 # RAG Project
 
-这是一个面向扫地机器人知识库问答的 RAG 项目，包含向量检索、BM25/Hybrid 检索、Cross-Encoder 重排、Redis 精确缓存、语义缓存和 RAG MCP Server。
+这是一个面向新能源充电桩售后知识库问答的 RAG 项目，包含向量检索、BM25/Hybrid 检索、Cross-Encoder 重排、Redis 精确缓存、语义缓存和 RAG MCP Server。
 
 ## 包含内容
 
@@ -13,14 +13,6 @@
 - `config/`: 已脱敏的示例配置
 - `prompts/`: RAG 总结提示词，保留通用客服口径，不包含 Agent 工具调度规则
 - `data/`: 示例数据目录，不包含真实业务数据
-
-## 不应上传到 GitHub 的内容
-
-- `.venv/`, `__pycache__/`, `.pytest_cache/`
-- `.idea/`, `.vscode/`
-- `chroma_db*`, `md5.text`, `logs/`, `tmp/`
-- 真实知识库文档、客户数据、个人简历、渲染产物
-- 真实 Redis/MySQL 密码、API Key、内网地址
 
 ## 快速开始
 
